@@ -1,0 +1,3 @@
+{"id":"task:demo-continuity","kind":"task","status":"active","layer":"hot","summary":"Public demo task for continuity resume and next-step recall.","tags":["continuity","project"],"source":{"path":"tasks/demo-task.md"}}
+{"id":"memory:preference:mainland-legal-context","kind":"memory_long","status":"active","layer":"warm","summary":"Unless the user specifies otherwise, legal analysis defaults to the Mainland China legal context.","tags":["background","default-policy","legal"]}
+{"id":"rule:controlled-write-safety","kind":"rule","status":"active","layer":"warm","summary":"Prefer narrow, reviewable writes before promoting information into durable cross-task memory.","tags":["workflow","rule","governance"]}
