@@ -1,4 +1,4 @@
-# Continuity System
+# 记忆写入&治理&提权系统 for长期协作agent
 
 A public, cleaned version of a context continuity and memory recall system developed inside a private OpenClaw workspace.
 
